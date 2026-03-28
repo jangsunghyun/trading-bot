@@ -49,9 +49,12 @@ exchange = ccxt.binance({
     "secret": SECRET_KEY,
     "enableRateLimit": True,
     "options": {
-        "defaultType": "future"
+        "defaultType": "future",
+        'adjustForTimeDifference': True
     }
 })
+
+exchange.load_time_difference()
 
 # =========================
 # 전역 상태
